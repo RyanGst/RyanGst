@@ -2,8 +2,6 @@
 
 i'm a full-stack engineer in Ivaiporã, Brazil, with five years of experience building web apps, mobile apps, and infrastructure.
 
-i started out on web and mobile apps, then got more interested in the servers and services behind them. now i work mostly on the backend.
-
 i work with TypeScript, Node.js, Bun, Deno, React, React Native, Vue, and AWS.
 
 ### current work
