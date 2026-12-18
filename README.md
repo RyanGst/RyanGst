@@ -1,30 +1,19 @@
 ### hi, i'm ryan
 
-backend and platform engineer with 5+ years of experience building production systems across healthcare, education, and asset management.
+i'm a full-stack engineer in Ivaiporã, Brazil, with five years of experience building web apps, mobile apps, and infrastructure.
 
-focus:
-  distributed systems
-  async processing
-  data migrations
-  ci/cd
-  observability
-  aws infrastructure
-
-i mostly work with Node.js, TypeScript, Python, Redis, BullMQ, MongoDB, AWS, Docker, and GitHub Actions.
+i work with TypeScript, Node.js, Bun, Deno, React, React Native, Vue, and AWS.
 
 ### current work
 
-at TigerConnect/Twiage, i work on a healthcare platform used by:
+i build and run backend services at Twiage, a TigerConnect healthcare platform used by 880+ hospitals and 1,300+ EMS agencies. i moved an API that handles 3 million requests a day from MongoDB to Amazon DocumentDB with no downtime.
 
-- 880+ hospitals
-- 1,300+ EMS agencies
+outside of work, i tutor developers in the postgraduate mobile development program at UTFPR, where i studied. i write guides on [my blog](https://blog.ryanmac.dev/), mostly in Portuguese.
 
-### availability
+### contact
 
-based in Brazil, UTC-3.
-
-open to remote Backend Engineer and Platform Engineer roles through direct contractor or employer-of-record arrangements.
+i'm open to consulting and short-term engineering projects. [email me](mailto:me@ryanmac.dev), or find everything else at [ryanmac.dev](https://ryanmac.dev).
 
 <a href="https://wigle.net">
-<img height="30" border="0" src="https://wigle.net/bi/iqsoDlCXqrPxIoOBRGuWFw.png">
-</a> 
+<img height="30" border="0" src="https://wigle.net/bi/iqsoDlCXqrPxIoOBRGuWFw.png" alt="WiGLE stats">
+</a>
