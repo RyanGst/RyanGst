@@ -8,7 +8,7 @@ i work with TypeScript, Node.js, Bun, Deno, React, React Native, Vue, and AWS.
 
 ### current work
 
-i build and run backend services at TigerConnect (Twiage), a healthcare platform used by 880+ hospitals and 1,300+ EMS agencies. i moved an API that handles 3 million requests a day from MongoDB to Amazon DocumentDB with no downtime.
+i build and run backend services at Twiage, a TigerConnect healthcare platform used by 880+ hospitals and 1,300+ EMS agencies. i moved an API that handles 3 million requests a day from MongoDB to Amazon DocumentDB with no downtime.
 
 outside of work, i tutor developers in the postgraduate mobile development program at UTFPR, where i studied. i write guides on [my blog](https://blog.ryanmac.dev/), mostly in Portuguese.
 
